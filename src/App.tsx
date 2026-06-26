@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Compass, ShieldAlert, Heart } from 'lucide-react';
 import { ActiveTab } from './types';
+import hesterPortrait from './assets/images/hester_portrait_1782270489913.jpg';
 
 // Component Imports
 import Navbar from './components/Navbar';
@@ -23,7 +24,7 @@ export default function App() {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Hester Phillips - Arts Therapy & Open Floor Movement",
-    "image": "/src/assets/images/hester_portrait_1782270489913.jpg",
+    "image": hesterPortrait,
     "description": "Registered Arts Therapist (AThR) holding a clinical Master of Arts with First Class Honours, and accredited Open Floor Movement Teacher in Nelson, New Zealand. Providing trauma-informed art therapy, conscious dance meditation circles, and somatic healing.",
     "address": {
       "@type": "PostalAddress",

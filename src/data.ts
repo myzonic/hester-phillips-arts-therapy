@@ -1,11 +1,15 @@
 import { EventItem, TestimonialItem } from './types';
+import heroDance from './assets/images/hero_dance_1782270434019.jpg';
+import artsTherapyStudio from './assets/images/arts_therapy_studio_1782270452550.jpg';
+import openFloorStudio from './assets/images/open_floor_studio_1782270470478.jpg';
+import hesterPortrait from './assets/images/hester_portrait_1782270489913.jpg';
 
 // Image references
 export const IMAGES = {
-  heroDance: '/src/assets/images/hero_dance_1782270434019.jpg',
-  artsTherapyStudio: '/src/assets/images/arts_therapy_studio_1782270452550.jpg',
-  openFloorStudio: '/src/assets/images/open_floor_studio_1782270470478.jpg',
-  hesterPortrait: '/src/assets/images/hester_portrait_1782270489913.jpg',
+  heroDance,
+  artsTherapyStudio,
+  openFloorStudio,
+  hesterPortrait,
 };
 
 // Poetic quotes matching Hester's style
